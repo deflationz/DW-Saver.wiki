@@ -1,0 +1,2 @@
+To join our discord type "discord" in the initial start up of DW Saver and you will automatically be brought to our invite in your default web browser.
+Otherwise join via [this button.](https://discord.gg/XxsQzu738M)
